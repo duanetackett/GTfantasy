@@ -165,19 +165,15 @@ export default function PicksForm({
             <br />
             Any entries without payment at 11:00 tournament time on Saturday will be deleted.
           </p>
-          <p className="text-gray-700 font-medium mb-4">Would you like to create another entry?</p>
-          <div className="flex gap-3 justify-center">
-            <button
-              onClick={handleAddEntry}
-              className="bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700 transition font-medium"
-            >
-              Yes, Add Entry
-            </button>
+          <p className="text-gray-700 font-medium mb-4">
+            Your picks have been saved. You can create another sheet by clicking &ldquo;Make or Edit Your Picks&rdquo; on the main page.
+          </p>
+          <div className="flex justify-center">
             <button
               onClick={() => router.push("/dashboard")}
-              className="bg-gray-100 text-gray-700 px-6 py-2 rounded-lg hover:bg-gray-200 transition font-medium"
+              className="bg-green-600 text-white px-8 py-2 rounded-lg hover:bg-green-700 transition font-medium"
             >
-              No, I'm Done
+              OK
             </button>
           </div>
         </div>
